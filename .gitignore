@@ -24,3 +24,7 @@ vendor/
 phpunit.phar
 # local phpunit config
 /phpunit.xml
+
+# Node.js dependencies
+node_modules/
+package-lock.json
